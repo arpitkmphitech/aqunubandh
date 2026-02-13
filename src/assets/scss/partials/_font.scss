@@ -1,0 +1,16 @@
+@include font-face($hellix, 100, normal, 'Hellix-Thin');
+@include font-face($hellix, 100, italic, 'Hellix-ThinItalic');
+@include font-face($hellix, 300, normal, 'Hellix-Light');
+@include font-face($hellix, 300, italic, 'Hellix-LightItalic');
+@include font-face($hellix, normal, normal, 'Hellix-Regular');
+@include font-face($hellix, normal, italic, 'Hellix-RegularItalic');
+@include font-face($hellix, 500, normal, 'Hellix-Medium');
+@include font-face($hellix, 500, italic, 'Hellix-MediumItalic');
+@include font-face($hellix, 600, normal, 'Hellix-SemiBold');
+@include font-face($hellix, 600, italic, 'Hellix-SemiBoldItalic');
+@include font-face($hellix, bold, normal, 'Hellix-Bold');
+@include font-face($hellix, bold, italic, 'Hellix-BoldItalic');
+@include font-face($hellix, 800, normal, 'Hellix-ExtraBold');
+@include font-face($hellix, 800, italic, 'Hellix-ExtraBoldItalic');
+@include font-face($hellix, 900, normal, 'Hellix-Black');
+@include font-face($hellix, 900, italic, 'Hellix-BlackItalic');

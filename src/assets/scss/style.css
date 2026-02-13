@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-RegularItalic.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-BoldItalic.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Hellix";
+  src: url("/assets/fonts/hellix/Hellix-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}/*# sourceMappingURL=style.css.map */
